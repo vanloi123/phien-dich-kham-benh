@@ -1,0 +1,80 @@
+# TRUY VẤN THỬ — MẪU MINH HỌA, KHÔNG PHẢI SỐ LIỆU THẬT.
+# Thí nghiệm thật: thay bằng 100 truy vấn do 3–4 người gõ tự nhiên (có dấu, không dấu, sai chính tả).
+# Mỗi dòng: truy vấn | mã câu đúng
+sốt | B01
+sot | B01
+co sot ko | B01
+ret run | B02
+chong mat | B04
+hoa mat | B04
+ngat | B05
+an ngon mieng | B06
+ngua | B09
+noi man | B09
+phu chan | B10
+mo hoi dem | B11
+cho dau | C02
+dau nhieu hay it | C04
+dau may ngay | C05
+dau lan | C07
+thuoc giam dau | C10
+ho | D01
+ho dom | D02
+mau dom | D03
+kho tho | D04
+khó thở | D04
+dau hong | D06
+so mui | D07
+buon non | E01
+oi | E01
+non may lan | E02
+tieu chay | E03
+ia chay | E03
+di ngoai may lan | E04
+phan | E05
+tao bon | E06
+o chua | E07
+nam rung | E08
+vang da | E10
+tieu buot | F01
+tieu rat | F01
+nuoc tieu do | F03
+dau lung | F04
+co thai | G01
+co bau | G01
+mang thai may thang | G02
+kinh nguyet | G03
+ra mau | G04
+vo oi | G07
+nhin mo | G08
+kham thai | G09
+cho con bu | G10
+co giat | H02
+li bi | H03
+tiem chung | H06
+di ung thuoc | I01
+thuoc nam | I03
+cao huyet ap | I04
+huyet ap cao | I04
+tieu duong | I05
+mo | I06
+uong ruou | I07
+tai nan xe | J01
+dap dau | J03
+cho can | J06
+ran can | J06
+nam len giuong | K01
+ha mieng | K03
+do huyet ap | K04
+lay mau xet nghiem | K06
+chuyen vien | K07
+theo doi | K08
+# một số lỗi gõ thường gặp
+sôt | B01
+choang mat | B04
+tieu chayy | E03
+dau bugn | G05
+kho thoo | D04
+diung thuoc | I01
+huyêt ap | I04
+nhuc dau | G08
